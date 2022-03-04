@@ -3,13 +3,15 @@ Welcome to the MLG wiki! Here we can share some notes and ideas to discuss.
 ## Task:
 ...
 
+## Biology:
+
 ## Data Type:
 ...
 
-## Preprocessing:
+## Pre-processing:
 ...
 
-## Modeling type (regression, classification, NLP):
+## Modeling task (regression, classification, NLP, etc):
 ...
 
 ## Model(s):
@@ -18,4 +20,6 @@ Welcome to the MLG wiki! Here we can share some notes and ideas to discuss.
 ## Misc  
 ...
 
+## Resources/Papers
+...
 
