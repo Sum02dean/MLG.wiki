@@ -18,9 +18,9 @@ Welcome to the MLG wiki! Here we can share some notes and ideas to discuss.
 ## Model(s):
 ...
 
-## Misc  
+## Misc:
 ...
 
-## Resources/Papers
+## Resources/Papers:
 ...
 
