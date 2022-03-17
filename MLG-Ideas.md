@@ -38,7 +38,7 @@ Initial model ideas:
 **IF** high density DNAse signal present.
 * We could make use of the sequence either explicitly (e.g. DNA position present in column order for tabular data) or explicit - use nucleotide sequence (k-mers) as a feature. Else we use non-spatial oriented design matrix.
 
-* Since epigenetic marks work in combination and can be either active or repressive, we should simply provide their normalized density as features for carefully chosen TFs instead of defining categorically present/absent OHE.
+* Since epigenetic marks work in combination and can be either active or repressive to variable extents, we should simply provide their normalized density as features for carefully chosen TFs instead of defining categorically present/absent OHE.
 
 * Identification of epigenetic marks can be chosen by examining the most highly variable TFs for a given cell line (or across cell-lines) for given genes. This is similar to the idea in highly variable gene analysis for ScRNA-seq genomics. High variability across differential expressed genes could signify a valid biological association. Once we select for the top-n variable TFs, we can draw up a correlation table with the labels and see what signal is present in the context of gene expression (neg-corr, pos-corr, zero-corr). 
 
