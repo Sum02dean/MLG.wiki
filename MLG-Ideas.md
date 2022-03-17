@@ -19,7 +19,7 @@ Some common file types
 
 ## Pre-processing and data:
 * Features - Pseudo-log2 normalized count data, 
-* Labels - raw count data for a set of provided genes genes.
+* Labels - raw count data for a set of provided genes.
 
 ## Modeling task (regression, classification, NLP, etc):
 Regression
