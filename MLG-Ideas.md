@@ -44,7 +44,7 @@ Initial model ideas:
 
 * Perhaps could use spatial auto-correlation e.g. [Moran's I](https://www.youtube.com/watch?v=OJU8GNW9grc) to identify associations based on mixture of marker signal and genomic sequence position. 
 
-* We should probably rely heavily on  DNAse as a heuristic to prioritize sequence locality. 
+* We should probably rely heavily on  DNAse as a heuristic to prioritize sequence locality and markers that co-localize at these points.
 
 
 
