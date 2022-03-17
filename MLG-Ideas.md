@@ -11,7 +11,7 @@ Epigenteics give insights into the transcriptional activity of genes. Common "da
 * Sequence annotation - Information about 5'-3' untranslated regions (UTRs), transcription start sties(TSS), intronic (non-coding) and exonic (coding) DNA regions. 
 
 
-# File types:
+## File types:
 Some common file types
 * .BED - Used to store genomic regions as coordinates and associated annotations.
 * .bigwig - Used to store dense, continuous data that will be displayed in the Genome Browser as a graph.
