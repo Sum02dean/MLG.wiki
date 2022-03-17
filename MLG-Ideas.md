@@ -9,6 +9,7 @@ Epigenteics give insights into the transcriptional activity of genes. Common "da
 * DNAse: ChIP-seq data - pulls down regions on open-chromatin (unwound DNA) i.e. areas where no histones proteins are present.
 * Epigenetic marker tracks - Show transcription factor binding. The correlation between combinatorial TFs and gene activation/repression is not obvious.
 * Sequence annotation - Information about 5'-3' untranslated regions (UTRs), transcription start sties(TSS), intronic (non-coding) and exonic (coding) DNA regions. 
+* Nucleotide sequence 
 
 
 ## File types:
