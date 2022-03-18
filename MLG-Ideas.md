@@ -35,8 +35,9 @@ Initial model ideas:
 * Gaussian process with quadratic kernel or mixed kernels
 
 ## Misc:
-* Intuitively - We are more interested in regions containing and flanking TTS (1-4 Mbp). Intronic regions are interesting 
-**IF** high density DNAse signal present.
+* Intuitively - We are more interested in regions containing and flanking TTS (1-4 Mbp). Intronic regions are interesting **IF** high density DNAse signal present. Note that the deep learning framework [ExPecto](https://www.nature.com/articles/s41588-018-0160-6) used DNA regions in the order of 40kbp for promotor proximal regions. 
+
+
 * We could make use of the sequence either explicitly (e.g. DNA position present in column order for tabular data) or explicit - use nucleotide sequence (k-mers) as a feature. Else we use non-spatial oriented design matrix.
 
 * Since epigenetic marks work in combination and can be either active or repressive to variable extents, we should simply provide their normalized density as features for carefully chosen TFs instead of defining categorically present/absent OHE.
