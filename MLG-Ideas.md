@@ -27,6 +27,8 @@ Some common file types
 * Features - Pseudo-log2 normalized count data, 
 * Labels - raw count data for a set of provided genes.
 
+[//]: #  i think both pseudo-log2 normalised count data  and raw count data refer to gene expression that we need to predict 
+
 ## Modeling task (regression, classification, NLP, etc):
 Regression
 
