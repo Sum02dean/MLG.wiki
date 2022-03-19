@@ -11,7 +11,7 @@ Epigenteics give insights into the transcriptional activity of genes. Common "da
 [//]: # not sure how DNAse and CHIP-seq data is related
 * Epigenetic marker tracks - Show transcription factor binding. The correlation between combinatorial TFs and gene activation/repression is not obvious.
 
-[//]: #  From my understanding, epigenetic marker tracks are [CHIP-seq data show histone modification](https://www.sciencedirect.com/science/article/pii/S1046202320300591#b0010). It might correlated with TF biding but not directly provide such information ?
+[//]: #  From my understanding, epigenetic marker tracks are [CHIP-seq data show histone modification](https://ccg.epfl.ch/chipseq/doc/chipseq_tutorial_intro.php). It might correlated with TF binding but not directly provide such information ?
 
 * Sequence annotation - Information about 5'-3' untranslated regions (UTRs), transcription start sties(TSS), intronic (non-coding) and exonic (coding) DNA regions. 
 * Nucleotide sequence 
