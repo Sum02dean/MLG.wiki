@@ -7,8 +7,10 @@ Predict gene expression from epigenetic code and sequence data.
 Epigenteics give insights into the transcriptional activity of genes. Common "data-tracks" are listed:
 
 * DNAse: ChIP-seq data - pulls down regions on open-chromatin (unwound DNA) i.e. areas where no histones proteins are present.
+
 [//]: # not sure how DNAse and CHIP-seq data is related
 * Epigenetic marker tracks - Show transcription factor binding. The correlation between combinatorial TFs and gene activation/repression is not obvious.
+
 [//]: #  From my understanding, epigenetic marker tracks are CHIP-seq data show histone modification. It might correlated with TF biding but not directly provide such information ?
 * Sequence annotation - Information about 5'-3' untranslated regions (UTRs), transcription start sties(TSS), intronic (non-coding) and exonic (coding) DNA regions. 
 * Nucleotide sequence 
