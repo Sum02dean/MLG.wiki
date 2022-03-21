@@ -1,4 +1,4 @@
 ### Covariate shift for provided train and validation data
-<img width="406" alt="image" src="https://user-images.githubusercontent.com/36505689/159244018-810f2e66-f3a3-4890-bcc2-165fe219cdae.png">
+<img width="406" alt="image" src="https://user-images.githubusercontent.com/36505689/159244604-e238de65-4a46-445e-a145-50528165d595.png">
 
-The distribution in GEX values across all chromosomes is not drastically different, given a randomly balanced training subset vs full validation set. The data extends in the negative range which is something to keep in mind. Also remember that the data is a ZINB distribution - may cause issues with the Gaussian input assumption of deep-neural nets.
+The distribution in GEX values across all chromosomes is not drastically different, given a randomly balanced training subset vs full validation set. The data extends in the negative range which is something to keep in mind. Also remember that the data is a ZINB distribution - may cause issues with the Gaussian input assumption of deep-neural nets. - Dean
