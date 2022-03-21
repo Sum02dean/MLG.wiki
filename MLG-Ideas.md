@@ -23,7 +23,7 @@ Epigenteics give insights into the transcriptional activity of genes. Common "da
 Some common file types
 * [.bed](https://en.wikipedia.org/wiki/BED_(file_format)) - Used to store genomic regions as coordinates and associated annotations.
 * [.bigwig](https://software.broadinstitute.org/software/igv/bigwig) - Used to store dense, continuous data that will be displayed in the Genome Browser as a graph.
-* [.fa] (https://software.broadinstitute.org/software/igv/FASTA) - Fasta format, used to specify the reference genome sequence.
+* [.fa](https://software.broadinstitute.org/software/igv/FASTA) - Fasta format, used to specify the reference genome sequence.
 
 
 ## Pre-processing and data:
